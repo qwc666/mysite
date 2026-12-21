@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141516">
+  <title>Spotify | Muzyka i linki</title>
+  <link rel="icon" type="image/x-icon" href="assets\logos\myLogo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Muzyka i linki — strona główna">
+        <span class="brand-image" aria-hidden="true"></span><span class="brand-name">Muzyka i linki</span>
+      </a>
+      <nav class="site-nav" aria-label="Nawigacja główna"><a href="index.html">Start</a><a
+          href="znaczenieUtworow.html">Znaczenia</a><a href="linki.html">Linki</a><a href="analyzeSpotifyData.html"
+          aria-current="page">Spotify</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <nav class="breadcrumbs" aria-label="Ścieżka nawigacji"><a href="index.html">Start</a><img class="icon"
+        src="assets/icons/chevron-right.png" alt="" aria-hidden="true" width="24" height="24"><span
+        aria-current="page">Spotify</span></nav>
+    <header class="page-intro">
+      <h1>Statystyki Spotify</h1>
+    </header>
+    <aside class="spotify-manage"><a class="button button-quiet"
+        href="https://www.google.com/search?q=spotify+manage+apps&amp;client=firefox-b-d&amp;hs=rVBq&amp;sca_esv=c20455dc7eca16bd&amp;ei=wntGataoCqCh1fIPxvGkoAE&amp;biw=1920&amp;bih=919&amp;ved=0ahUKEwjWkZ7vn7SVAxWgUFUIHcY4CRQQ4dUDCBA&amp;uact=5&amp;oq=spotify+manage+apps&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiE3Nwb3RpZnkgbWFuYWdlIGFwcHMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyChAAGEcY1gQYsAMyDRAAGIAEGIoFGEMYsAMyFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBSPsEUABYAHABeAGQAQCYAQCgAQCqAQC4AQPIAQCYAgGgAgiYAwCIBgGQBgq6BgQIARgZkgcBMaAHALIHALgHAMIHAzItMcgHBoAIAQ&amp;sclient=gws-wiz-serp"
+        target="_blank">Zarządzaj aplikacjami Spotify <img class="icon" src="assets/icons/external.png" alt=""
+          aria-hidden="true" width="24" height="24"></a>
+      <p lang="en">After you&#39;ve had your fun poking around your data, you can easily unlink your account from each
+        site by going to Spotify app settings and selecting &quot;Remove Access.&quot;</p>
+    </aside>
+    <div class="filter-bar">
+      <div class="filter-field search-field"><label for="catalog-search">Szukaj w katalogu</label><img class="icon"
+          src="assets/icons/search.png" alt="" aria-hidden="true" width="24" height="24">
+        <input id="catalog-search" type="search" data-search placeholder="Wpisz szukaną frazę…">
+      </div>
+
+    </div>
+    <p class="filter-status" data-filter-status aria-live="polite"></p>
+    <p class="empty-state" data-empty hidden>Brak wyników. Spróbuj innej frazy lub wybierz wszystkie albumy.</p>
+    <div class="tool-grid"><a class="tool-card" data-filter-item href="https://www.statsforspotify.com/"
+        target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 01</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Stats for Spotify</h3>
+        <p lang="en">Discover your most listened tracks, artists and genres - visualised in clean, personal charts that
+          update every day.</p>
+      </a><a class="tool-card" data-filter-item href="https://pudding.cool/2021/10/judge-my-music/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 02</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">How Bad Is Your Streaming Music?</h3>
+        <p lang="en">A sophisticated A.I. judges your awful taste in music.</p>
+      </a><a class="tool-card" data-filter-item href="https://www.instafest.app/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 03</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Instafest</h3>
+        <p lang="en">Create your dream festival lineup</p>
+      </a><a class="tool-card" data-filter-item href="https://icebergify.com/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 04</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">icebergify</h3>
+        <p lang="en">Grabs the top 50 artists of your short-term, medium-term, and long-term listening trends and
+          organizes them by their popularity or obscurity.</p>
+      </a><a class="tool-card" data-filter-item href="https://www.obscurifymusic.com/login" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 05</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Obscurify</h3>
+        <p lang="en">Tells you how obscure the music you listen to is compared to other Obscurify users. It&#39;ll also
+          show you your top five obscure artists and will rate your music&#39;s happiness, danceability, and energy
+          compared to other users.</p>
+      </a><a class="tool-card" data-filter-item href="https://huangdarren1106.github.io/#" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 06</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Spotify Pie</h3>
+        <p lang="en">Analyzes your Spotify listening and organizes it into a highly sharable pie chart of all the genres
+          you&#39;ve listened to in the last month. Below the chart, the website reveals your most-listened-to genres
+          and your top artists of the month, too.</p>
+      </a><a class="tool-card" data-filter-item href="https://volt.fm/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 07</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">volt.fm</h3>
+        <p lang="en">You can see your top artists, songs, and albums but also more nuanced data like number of players,
+          most active hours for listening, and number of plays.</p>
+      </a><a class="tool-card" data-filter-item href="https://discoverquickly.com/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 08</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Discover Quickly</h3>
+        <p lang="en">Sorts your playlists, top songs, and top artists by different criteria, like popularity and
+          danceability. It also lists all of Spotify&#39;s wildly specific genres like &quot;deep metalcore,&quot;
+          &quot;acid house,&quot; and &quot;charred death.&quot; The tool will make you a playlist of that genre or can
+          generate a playlist of songs of a random genre.</p>
+      </a><a class="tool-card" data-filter-item href="https://musictaste.space/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 09</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">MusicTaste.Space</h3>
+        <p lang="en">Allows you to compare your listening with another Spotify user. Just send a friend the link on the
+          homepage and it will show you all the overlap between your top songs and top artists.</p>
+      </a><a class="tool-card" data-filter-item href="https://receiptify.herokuapp.com/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 10</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Receiptify</h3>
+        <p lang="en">Transforms your favorite songs into a cute little receipt of your musical taste. Choose your top
+          tracks of the last month, last six months, or of all time.</p>
+      </a><a class="tool-card" data-filter-item href="https://moodify.toasted.ai/" target="_blank">
+        <div class="card-top"><span class="card-index">Narzędzie / 11</span><span class="card-arrow"><img class="icon"
+              src="assets/icons/external.png" alt="" aria-hidden="true" width="24" height="24"></span></div>
+        <h3 lang="en">Moodify</h3>
+        <p lang="en">Makes AI-generated playlists based on the mood of the song you&#39;re currently listening to.</p>
+      </a></div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="footer-brand">Muzyka i linki</span>
+      <a href="#main">Wróć na górę ↑</a>
+    </div>
+  </footer>
+  <div class="toast" data-toast role="status" hidden></div>
+</body>
+
+</html>
